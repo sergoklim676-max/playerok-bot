@@ -1786,7 +1786,7 @@ def handle_message(message):
 <b>Возможные причины:</b>
 • Нарушение правил системы
 • Подозрительная активность
-Для получения подробной информации обратитесь в техподдержку: @yourr_support
+Для получения подробной информации обратитесь в техподдержку: @your_support
 """
                     bot.send_message(target_user_id, user_notification, parse_mode='HTML')
                 except:

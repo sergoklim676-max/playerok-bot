@@ -243,7 +243,7 @@ def withdraw_balance_menu(user_id):
 • USDT: 10
 • STARS: 1000</i>
 
-<b>{_t(user_id, 'balance_contact_support')}</b> @yourr_support"""
+<b>{_t(user_id, 'balance_contact_support')}</b> @your_support"""
 
     keyboard = InlineKeyboardMarkup(row_width=1)
     keyboard.add(InlineKeyboardButton(_t(user_id, 'btn_to_profile'), callback_data='my_profile'))

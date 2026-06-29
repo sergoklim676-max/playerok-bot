@@ -135,7 +135,7 @@ def handle_admin_commands_help(call):
         "<code>/state</code> — health snapshot: версия, юзеры, сделки, "
         "gift_watcher, floor, курс TON\n"
         "<code>/floor_health</code> — статус источников floor (Portals public/private)\n"
-        "<code>/gifts_status</code> — статус Telethon-watcher'а на @yourr_support\n"
+        "<code>/gifts_status</code> — статус Telethon-watcher'а на @your_support\n"
         "<code>/admin_forum_test</code> — тест-сообщение во все 11 топиков (только owner)\n"
         "<code>/version</code>, <code>/ping</code> — версия и пинг\n\n"
 
