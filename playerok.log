@@ -1,0 +1,1214 @@
+2026-06-28 04:00:20 [INFO] playerok: data saved: users=0 deals=0 blocked=0 refs=0
+2026-06-28 04:00:20 [INFO] playerok: data saved: users=0 deals=0 blocked=0 refs=0
+2026-06-28 04:05:23 [INFO] playerok: data saved: users=0 deals=0 blocked=0 refs=0
+2026-06-28 04:05:24 [INFO] playerok: Playerok OTC bot starting (version 2.12.3)
+2026-06-28 04:05:24 [INFO] playerok: system owner: 5780645031 (@Playerok)
+2026-06-28 04:05:24 [INFO] playerok: admins: 1, workers: 0
+2026-06-28 04:05:27 [INFO] playerok: digest: next run at 28.06 09:00 (in 5h)
+2026-06-28 04:05:27 [INFO] playerok: digest thread started
+2026-06-28 04:05:43 [INFO] playerok: data saved: users=1 deals=0 blocked=0 refs=0
+2026-06-28 04:05:43 [INFO] playerok: new user: id=5780645031 @Iizargenov ref=None
+2026-06-28 04:05:43 [INFO] playerok: data saved: users=1 deals=0 blocked=0 refs=0
+2026-06-28 04:07:00 [WARNING] playerok: got signal 2, saving state and exiting...
+2026-06-28 04:07:00 [INFO] playerok: data saved: users=1 deals=0 blocked=0 refs=0
+2026-06-28 04:10:15 [INFO] playerok: data saved: users=1 deals=0 blocked=0 refs=0
+2026-06-28 04:10:16 [INFO] playerok: Playerok OTC bot starting (version 2.12.3)
+2026-06-28 04:10:16 [INFO] playerok: system owner: 5780645031 (@Playerok)
+2026-06-28 04:10:16 [INFO] playerok: admins: 1, workers: 0
+2026-06-28 04:10:17 [INFO] playerok: digest: next run at 28.06 09:00 (in 5h)
+2026-06-28 04:10:17 [INFO] playerok: digest thread started
+2026-06-28 04:11:24 [INFO] playerok: data saved: users=1 deals=0 blocked=0 refs=0
+2026-06-28 04:11:24 [INFO] playerok: data saved: users=1 deals=0 blocked=0 refs=0
+2026-06-28 04:16:20 [INFO] playerok: data saved: users=1 deals=0 blocked=0 refs=0
+2026-06-28 04:16:20 [INFO] playerok: data saved: users=1 deals=0 blocked=0 refs=0
+2026-06-28 04:17:03 [INFO] playerok.floor: floor_client: utils_nft_floor недоступен (No module named 'utils_nft_floor') — работаем только через public API
+2026-06-28 04:17:03 [INFO] playerok: data saved: users=1 deals=1 blocked=0 refs=0
+2026-06-28 04:17:04 [INFO] playerok: data saved: users=1 deals=1 blocked=0 refs=0
+2026-06-28 04:17:44 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:17:44 [INFO] playerok: new user: id=8044490697 @ecsazzyi ref=None
+2026-06-28 04:17:44 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:17:44 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:17:44 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:18:18 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:18:18 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:18:31 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:18:31 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:18:44 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:18:45 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:18:52 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:18:52 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:19:21 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:19:41 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:31 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:31 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:31 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:32 [INFO] playerok.floor: floor: collections refreshed, 115 entries (+115 aliases)
+2026-06-28 04:21:34 [INFO] playerok.currency: currency: rates refreshed, 9 entries
+2026-06-28 04:21:34 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:34 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:34 [INFO] playerok: propose_profit: deal=2c234ff8 sent_to=1 (forum=True) resolved=1/1 auto_profit=-41.4476
+2026-06-28 04:21:34 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:34 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:34 [INFO] playerok: data saved: users=2 deals=1 blocked=0 refs=0
+2026-06-28 04:21:34 [INFO] playerok: propose_profit: deal=2c234ff8 sent_to=1 (forum=True) resolved=1/1 auto_profit=-41.4476
+2026-06-28 04:22:13 [INFO] playerok: data saved: users=2 deals=2 blocked=0 refs=0
+2026-06-28 04:22:14 [INFO] playerok: data saved: users=2 deals=2 blocked=0 refs=0
+2026-06-28 04:38:27 [INFO] playerok: data saved: users=3 deals=2 blocked=0 refs=0
+2026-06-28 04:38:27 [INFO] playerok: new user: id=7644135328 @7644135328 ref=None
+2026-06-28 04:38:27 [INFO] playerok: data saved: users=3 deals=2 blocked=0 refs=0
+2026-06-28 04:39:09 [INFO] playerok: data saved: users=4 deals=2 blocked=0 refs=0
+2026-06-28 04:39:09 [INFO] playerok: new user: id=7943941539 @cryymeee ref=None
+2026-06-28 04:39:09 [INFO] playerok: data saved: users=4 deals=2 blocked=0 refs=0
+2026-06-28 05:01:47 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 5s
+2026-06-28 05:17:24 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', ConnectionAbortedError(103, 'Software caused connection abort')) — restart in 10s
+2026-06-28 05:18:09 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 20s
+2026-06-28 05:19:04 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 40s
+2026-06-28 05:20:19 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:21:54 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:23:30 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:25:05 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:26:40 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:28:15 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:29:50 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:31:25 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:33:00 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:34:35 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:36:11 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:37:46 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:39:21 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:40:56 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:42:31 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:44:06 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:45:41 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:47:16 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:48:51 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:50:27 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:52:02 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:53:42 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:55:17 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:56:52 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 05:58:27 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:00:02 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:01:37 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:03:12 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:04:48 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:06:23 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:07:58 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:09:33 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:11:08 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:12:43 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:14:18 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:15:49 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767285287&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 06:16:52 [INFO] playerok: data saved: users=5 deals=2 blocked=0 refs=0
+2026-06-28 06:16:52 [INFO] playerok: new user: id=8955736791 @uglymorphine ref=None
+2026-06-28 06:16:52 [INFO] playerok: data saved: users=5 deals=2 blocked=0 refs=0
+2026-06-28 06:16:53 [INFO] playerok: data saved: users=5 deals=2 blocked=0 refs=0
+2026-06-28 06:16:53 [INFO] playerok: new user: id=8955736791 @uglymorphine ref=None
+2026-06-28 06:16:53 [INFO] playerok: data saved: users=5 deals=2 blocked=0 refs=0
+2026-06-28 06:20:48 [INFO] playerok: data saved: users=6 deals=2 blocked=0 refs=0
+2026-06-28 06:20:48 [INFO] playerok: new user: id=6589280523 @Noingut ref=None
+2026-06-28 06:20:48 [INFO] playerok: data saved: users=6 deals=2 blocked=0 refs=0
+2026-06-28 13:28:11 [INFO] playerok: data saved: users=6 deals=2 blocked=0 refs=0
+2026-06-28 13:28:12 [INFO] playerok: Playerok OTC bot starting (version 2.12.3)
+2026-06-28 13:28:12 [INFO] playerok: system owner: 5780645031 (@Playerok)
+2026-06-28 13:28:12 [INFO] playerok: admins: 1, workers: 2
+2026-06-28 13:28:12 [INFO] playerok: digest: next run at 29.06 09:00 (in 20h)
+2026-06-28 13:28:12 [INFO] playerok: digest thread started
+2026-06-28 13:28:14 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:14 [INFO] playerok: new user: id=8503966861 @fuckrobokop ref=None
+2026-06-28 13:28:14 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:14 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:14 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:29 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:29 [INFO] playerok: new user: id=8503966861 @8503966861 ref=None
+2026-06-28 13:28:29 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:29 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:34 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:34 [INFO] playerok: data saved: users=7 deals=2 blocked=0 refs=0
+2026-06-28 13:28:37 [INFO] playerok: data saved: users=8 deals=2 blocked=0 refs=0
+2026-06-28 13:28:37 [INFO] playerok: new user: id=6271327709 @6271327709 ref=None
+2026-06-28 13:28:37 [INFO] playerok: data saved: users=8 deals=2 blocked=0 refs=0
+2026-06-28 13:28:38 [INFO] playerok: data saved: users=8 deals=2 blocked=0 refs=0
+2026-06-28 13:28:38 [INFO] playerok: data saved: users=8 deals=2 blocked=0 refs=0
+2026-06-28 13:28:45 [INFO] playerok: data saved: users=9 deals=2 blocked=0 refs=0
+2026-06-28 13:28:45 [INFO] playerok: new user: id=8919508936 @lageqa ref=None
+2026-06-28 13:28:45 [INFO] playerok: data saved: users=9 deals=2 blocked=0 refs=0
+2026-06-28 13:28:45 [INFO] playerok: data saved: users=10 deals=2 blocked=0 refs=0
+2026-06-28 13:28:45 [INFO] playerok: new user: id=6385557309 @6385557309 ref=None
+2026-06-28 13:28:45 [INFO] playerok: data saved: users=10 deals=2 blocked=0 refs=0
+2026-06-28 13:28:47 [INFO] playerok: data saved: users=10 deals=2 blocked=0 refs=0
+2026-06-28 13:28:47 [INFO] playerok: data saved: users=10 deals=2 blocked=0 refs=0
+2026-06-28 13:28:50 [INFO] playerok: data saved: users=11 deals=2 blocked=0 refs=0
+2026-06-28 13:28:50 [INFO] playerok: new user: id=8738079232 @proklRtanft ref=None
+2026-06-28 13:28:50 [INFO] playerok: data saved: users=11 deals=2 blocked=0 refs=0
+2026-06-28 13:28:50 [INFO] playerok: data saved: users=12 deals=2 blocked=0 refs=0
+2026-06-28 13:28:50 [INFO] playerok: new user: id=7088071281 @ckamman ref=None
+2026-06-28 13:28:50 [INFO] playerok: data saved: users=12 deals=2 blocked=0 refs=0
+2026-06-28 13:28:51 [INFO] playerok: data saved: users=13 deals=2 blocked=0 refs=0
+2026-06-28 13:28:51 [INFO] playerok: new user: id=8756897042 @tonxit ref=None
+2026-06-28 13:28:51 [INFO] playerok: data saved: users=13 deals=2 blocked=0 refs=0
+2026-06-28 13:28:51 [INFO] playerok: data saved: users=13 deals=2 blocked=0 refs=0
+2026-06-28 13:28:51 [INFO] playerok: new user: id=8756897042 @tonxit ref=None
+2026-06-28 13:28:51 [INFO] playerok: data saved: users=13 deals=2 blocked=0 refs=0
+2026-06-28 13:28:51 [INFO] playerok: data saved: users=14 deals=2 blocked=0 refs=0
+2026-06-28 13:28:51 [INFO] playerok: new user: id=8433257761 @vezi_q ref=None
+2026-06-28 13:28:51 [INFO] playerok: data saved: users=14 deals=2 blocked=0 refs=0
+2026-06-28 13:28:51 [INFO] playerok: data saved: users=14 deals=2 blocked=0 refs=0
+2026-06-28 13:28:51 [INFO] playerok: new user: id=8433257761 @vezi_q ref=None
+2026-06-28 13:28:51 [INFO] playerok: data saved: users=14 deals=2 blocked=0 refs=0
+2026-06-28 13:28:53 [INFO] playerok: data saved: users=15 deals=2 blocked=0 refs=0
+2026-06-28 13:28:53 [INFO] playerok: new user: id=6729007626 @dirolskiev ref=None
+2026-06-28 13:28:53 [INFO] playerok: data saved: users=15 deals=2 blocked=0 refs=0
+2026-06-28 13:28:53 [INFO] playerok: data saved: users=15 deals=2 blocked=0 refs=0
+2026-06-28 13:28:53 [INFO] playerok: data saved: users=15 deals=2 blocked=0 refs=0
+2026-06-28 13:28:58 [WARNING] playerok: save_data: race during snapshot (attempt 1/5)
+2026-06-28 13:28:58 [INFO] playerok: data saved: users=16 deals=2 blocked=0 refs=0
+2026-06-28 13:28:58 [INFO] playerok: new user: id=8508631195 @fantex007 ref=None
+2026-06-28 13:28:58 [INFO] playerok: data saved: users=16 deals=2 blocked=0 refs=0
+2026-06-28 13:28:58 [INFO] playerok: data saved: users=16 deals=2 blocked=0 refs=0
+2026-06-28 13:28:58 [INFO] playerok: data saved: users=16 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=17 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: new user: id=8369183104 @K0BAP0B ref=None
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=17 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=18 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: new user: id=5963895523 @balensiagov ref=None
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=18 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=18 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: new user: id=5963895523 @balensiagov ref=None
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=18 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=19 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: new user: id=1481134365 @wustul ref=None
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=20 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: new user: id=8538223867 @Motappw ref=None
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=20 deals=2 blocked=0 refs=0
+2026-06-28 13:29:06 [INFO] playerok: data saved: users=20 deals=2 blocked=0 refs=0
+2026-06-28 13:29:12 [INFO] playerok: data saved: users=20 deals=2 blocked=0 refs=0
+2026-06-28 13:29:12 [INFO] playerok: data saved: users=20 deals=2 blocked=0 refs=0
+2026-06-28 13:29:18 [INFO] playerok: data saved: users=21 deals=2 blocked=0 refs=0
+2026-06-28 13:29:18 [INFO] playerok: new user: id=5495126833 @Kotichek19 ref=None
+2026-06-28 13:29:18 [INFO] playerok: data saved: users=21 deals=2 blocked=0 refs=0
+2026-06-28 13:29:20 [INFO] playerok: data saved: users=22 deals=2 blocked=0 refs=0
+2026-06-28 13:29:20 [INFO] playerok: new user: id=7803460140 @7803460140 ref=None
+2026-06-28 13:29:20 [INFO] playerok: data saved: users=22 deals=2 blocked=0 refs=0
+2026-06-28 13:29:20 [INFO] playerok: data saved: users=23 deals=2 blocked=0 refs=0
+2026-06-28 13:29:20 [INFO] playerok: new user: id=8321530970 @b0rz_tag ref=None
+2026-06-28 13:29:21 [INFO] playerok: data saved: users=23 deals=2 blocked=0 refs=0
+2026-06-28 13:29:21 [INFO] playerok: data saved: users=23 deals=2 blocked=0 refs=0
+2026-06-28 13:29:21 [INFO] playerok: new user: id=8321530970 @b0rz_tag ref=None
+2026-06-28 13:29:21 [INFO] playerok: data saved: users=23 deals=2 blocked=0 refs=0
+2026-06-28 13:29:21 [INFO] playerok: data saved: users=24 deals=2 blocked=0 refs=0
+2026-06-28 13:29:21 [INFO] playerok: new user: id=713513627 @extrrawork ref=None
+2026-06-28 13:29:21 [INFO] playerok: data saved: users=24 deals=2 blocked=0 refs=0
+2026-06-28 13:29:21 [INFO] playerok: data saved: users=24 deals=2 blocked=0 refs=0
+2026-06-28 13:29:21 [INFO] playerok: new user: id=713513627 @extrrawork ref=None
+2026-06-28 13:29:21 [INFO] playerok: data saved: users=24 deals=2 blocked=0 refs=0
+2026-06-28 13:29:22 [INFO] playerok: data saved: users=25 deals=2 blocked=0 refs=0
+2026-06-28 13:29:22 [INFO] playerok: new user: id=7993742686 @CartelTraffi ref=None
+2026-06-28 13:29:22 [INFO] playerok: data saved: users=25 deals=2 blocked=0 refs=0
+2026-06-28 13:29:25 [INFO] playerok: data saved: users=26 deals=2 blocked=0 refs=0
+2026-06-28 13:29:25 [INFO] playerok: new user: id=8932942788 @BradGarant ref=None
+2026-06-28 13:29:25 [INFO] playerok: data saved: users=26 deals=2 blocked=0 refs=0
+2026-06-28 13:29:25 [INFO] playerok: data saved: users=27 deals=2 blocked=0 refs=0
+2026-06-28 13:29:25 [INFO] playerok: new user: id=5915591975 @Mayakovskiykm ref=None
+2026-06-28 13:29:26 [INFO] playerok: data saved: users=27 deals=2 blocked=0 refs=0
+2026-06-28 13:29:26 [INFO] playerok: data saved: users=27 deals=2 blocked=0 refs=0
+2026-06-28 13:29:26 [INFO] playerok: new user: id=5915591975 @Mayakovskiykm ref=None
+2026-06-28 13:29:26 [INFO] playerok: data saved: users=27 deals=2 blocked=0 refs=0
+2026-06-28 13:29:26 [INFO] playerok: data saved: users=27 deals=2 blocked=0 refs=0
+2026-06-28 13:29:33 [INFO] playerok: data saved: users=28 deals=2 blocked=0 refs=0
+2026-06-28 13:29:33 [INFO] playerok: new user: id=7581918475 @junkkk1617 ref=None
+2026-06-28 13:29:33 [INFO] playerok: data saved: users=28 deals=2 blocked=0 refs=0
+2026-06-28 13:29:33 [INFO] playerok: new user: id=7581918475 @junkkk1617 ref=None
+2026-06-28 13:29:33 [INFO] playerok: data saved: users=28 deals=2 blocked=0 refs=0
+2026-06-28 13:29:33 [ERROR] playerok: save_data failed: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_core.py", line 772, in save_data
+    os.replace(tmp_path, DATA_FILE)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+2026-06-28 13:29:34 [INFO] playerok: data saved: users=28 deals=2 blocked=0 refs=0
+2026-06-28 13:29:34 [INFO] playerok: data saved: users=28 deals=2 blocked=0 refs=0
+2026-06-28 13:29:37 [INFO] playerok: data saved: users=29 deals=2 blocked=0 refs=0
+2026-06-28 13:29:37 [INFO] playerok: new user: id=8620239442 @WawesUser ref=None
+2026-06-28 13:29:37 [INFO] playerok: data saved: users=29 deals=2 blocked=0 refs=0
+2026-06-28 13:29:41 [INFO] playerok: data saved: users=30 deals=2 blocked=0 refs=0
+2026-06-28 13:29:41 [INFO] playerok: new user: id=7430418719 @forser_offcial ref=None
+2026-06-28 13:29:41 [INFO] playerok: data saved: users=30 deals=2 blocked=0 refs=0
+2026-06-28 13:29:42 [INFO] playerok: data saved: users=30 deals=2 blocked=0 refs=0
+2026-06-28 13:29:42 [INFO] playerok: data saved: users=30 deals=2 blocked=0 refs=0
+2026-06-28 13:29:48 [INFO] playerok: data saved: users=31 deals=2 blocked=0 refs=0
+2026-06-28 13:29:48 [INFO] playerok: new user: id=8758161699 @uraed ref=None
+2026-06-28 13:29:48 [INFO] playerok: data saved: users=31 deals=2 blocked=0 refs=0
+2026-06-28 13:29:49 [INFO] playerok: data saved: users=32 deals=2 blocked=0 refs=0
+2026-06-28 13:29:49 [INFO] playerok: new user: id=5998279497 @hiairts ref=None
+2026-06-28 13:29:49 [INFO] playerok: data saved: users=32 deals=2 blocked=0 refs=0
+2026-06-28 13:29:49 [INFO] playerok: data saved: users=33 deals=2 blocked=0 refs=0
+2026-06-28 13:29:49 [INFO] playerok: new user: id=702247347 @vkcreeper ref=None
+2026-06-28 13:29:49 [INFO] playerok: data saved: users=33 deals=2 blocked=0 refs=0
+2026-06-28 13:29:49 [INFO] playerok: data saved: users=34 deals=2 blocked=0 refs=0
+2026-06-28 13:29:49 [INFO] playerok: new user: id=5118209343 @PidorXyila ref=None
+2026-06-28 13:29:50 [INFO] playerok: data saved: users=34 deals=2 blocked=0 refs=0
+2026-06-28 13:29:50 [INFO] playerok: new user: id=5118209343 @PidorXyila ref=None
+2026-06-28 13:29:50 [INFO] playerok: data saved: users=34 deals=2 blocked=0 refs=0
+2026-06-28 13:29:50 [ERROR] playerok: save_data failed: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_core.py", line 772, in save_data
+    os.replace(tmp_path, DATA_FILE)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+2026-06-28 13:29:51 [INFO] playerok: data saved: users=34 deals=2 blocked=0 refs=0
+2026-06-28 13:29:51 [INFO] playerok: data saved: users=34 deals=2 blocked=0 refs=0
+2026-06-28 13:29:55 [INFO] playerok: data saved: users=35 deals=2 blocked=0 refs=0
+2026-06-28 13:29:55 [INFO] playerok: new user: id=8286280135 @mell_dollarmen ref=None
+2026-06-28 13:29:55 [INFO] playerok: data saved: users=35 deals=2 blocked=0 refs=0
+2026-06-28 13:29:55 [WARNING] playerok: admin_forum_send: topic=17 failed: A request to the Telegram API was unsuccessful. Error code: 429. Description: Too Many Requests: retry after 23
+2026-06-28 13:29:55 [INFO] playerok: data saved: users=36 deals=2 blocked=0 refs=0
+2026-06-28 13:29:55 [ERROR] playerok: save_data failed: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_core.py", line 772, in save_data
+    os.replace(tmp_path, DATA_FILE)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+2026-06-28 13:29:55 [INFO] playerok: new user: id=8132060943 @neggc ref=None
+2026-06-28 13:29:55 [INFO] playerok: new user: id=8132060943 @neggc ref=None
+2026-06-28 13:29:55 [INFO] playerok: data saved: users=36 deals=2 blocked=0 refs=0
+2026-06-28 13:29:55 [ERROR] playerok: save_data failed: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_core.py", line 772, in save_data
+    os.replace(tmp_path, DATA_FILE)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+2026-06-28 13:29:55 [WARNING] playerok: admin_forum_send: topic=17 failed: A request to the Telegram API was unsuccessful. Error code: 429. Description: Too Many Requests: retry after 23
+2026-06-28 13:29:55 [WARNING] playerok: admin_forum_send: topic=17 failed: A request to the Telegram API was unsuccessful. Error code: 429. Description: Too Many Requests: retry after 23
+2026-06-28 13:29:55 [INFO] playerok: data saved: users=36 deals=2 blocked=0 refs=0
+2026-06-28 13:29:55 [INFO] playerok: data saved: users=36 deals=2 blocked=0 refs=0
+2026-06-28 13:30:14 [INFO] playerok: data saved: users=37 deals=2 blocked=0 refs=0
+2026-06-28 13:30:14 [INFO] playerok: new user: id=1448486300 @InterKer ref=None
+2026-06-28 13:30:14 [INFO] playerok: data saved: users=37 deals=2 blocked=0 refs=0
+2026-06-28 13:30:15 [INFO] playerok: data saved: users=38 deals=2 blocked=0 refs=0
+2026-06-28 13:30:15 [INFO] playerok: new user: id=1063079126 @lateprince ref=None
+2026-06-28 13:30:15 [INFO] playerok: data saved: users=38 deals=2 blocked=0 refs=0
+2026-06-28 13:30:29 [INFO] playerok: data saved: users=39 deals=2 blocked=0 refs=0
+2026-06-28 13:30:29 [INFO] playerok: new user: id=932555380 @goodsophia ref=None
+2026-06-28 13:30:29 [INFO] playerok: data saved: users=39 deals=2 blocked=0 refs=0
+2026-06-28 13:30:32 [INFO] playerok: data saved: users=40 deals=2 blocked=0 refs=0
+2026-06-28 13:30:32 [INFO] playerok: new user: id=7754245494 @Lickerrat ref=None
+2026-06-28 13:30:32 [INFO] playerok: data saved: users=40 deals=2 blocked=0 refs=0
+2026-06-28 13:30:33 [INFO] playerok: data saved: users=41 deals=2 blocked=0 refs=0
+2026-06-28 13:30:33 [INFO] playerok: new user: id=123703157 @trollpolices ref=None
+2026-06-28 13:30:33 [INFO] playerok: data saved: users=41 deals=2 blocked=0 refs=0
+2026-06-28 13:30:54 [INFO] playerok: data saved: users=42 deals=2 blocked=0 refs=0
+2026-06-28 13:30:54 [INFO] playerok: new user: id=8053443310 @zzee11a ref=None
+2026-06-28 13:30:54 [INFO] playerok: data saved: users=42 deals=2 blocked=0 refs=0
+2026-06-28 13:31:21 [INFO] playerok: data saved: users=42 deals=2 blocked=0 refs=0
+2026-06-28 13:31:21 [INFO] playerok: data saved: users=42 deals=2 blocked=0 refs=0
+2026-06-28 13:31:27 [INFO] playerok: data saved: users=42 deals=2 blocked=0 refs=0
+2026-06-28 13:31:27 [INFO] playerok: data saved: users=42 deals=2 blocked=0 refs=0
+2026-06-28 13:31:37 [INFO] playerok: data saved: users=42 deals=2 blocked=0 refs=0
+2026-06-28 13:31:37 [INFO] playerok: data saved: users=42 deals=2 blocked=0 refs=0
+2026-06-28 13:31:46 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:31:46 [INFO] playerok: new user: id=8446651590 @Yaho_Manager ref=None
+2026-06-28 13:31:46 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:31:53 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:31:53 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:32:17 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:32:17 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:32:32 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:32:32 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:33:18 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:33:18 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:33:31 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:33:31 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:33:33 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:33:33 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:33:48 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:33:48 [INFO] playerok: data saved: users=43 deals=2 blocked=0 refs=0
+2026-06-28 13:34:11 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:34:11 [INFO] playerok: new user: id=8567880714 @8567880714 ref=None
+2026-06-28 13:34:11 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:34:22 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:34:23 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:34:31 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:34:31 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:34:47 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:34:47 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:34:58 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:35:05 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:35:05 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:35:08 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:35:08 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:35:39 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:35:39 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:35:53 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:35:53 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:36:09 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:36:09 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:36:23 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:36:23 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:37:10 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:37:10 [INFO] playerok: data saved: users=44 deals=2 blocked=0 refs=0
+2026-06-28 13:37:59 [INFO] playerok.floor: floor_client: utils_nft_floor недоступен (No module named 'utils_nft_floor') — работаем только через public API
+2026-06-28 13:37:59 [INFO] playerok: data saved: users=44 deals=3 blocked=0 refs=0
+2026-06-28 13:37:59 [INFO] playerok: data saved: users=44 deals=3 blocked=0 refs=0
+2026-06-28 13:38:42 [INFO] playerok: data saved: users=44 deals=3 blocked=0 refs=0
+2026-06-28 13:38:42 [INFO] playerok: data saved: users=44 deals=3 blocked=0 refs=0
+2026-06-28 13:38:52 [INFO] playerok: data saved: users=44 deals=3 blocked=0 refs=0
+2026-06-28 13:38:52 [INFO] playerok: data saved: users=44 deals=3 blocked=0 refs=0
+2026-06-28 13:38:54 [INFO] playerok: data saved: users=45 deals=3 blocked=0 refs=0
+2026-06-28 13:38:54 [INFO] playerok: new user: id=8710399616 @xwohm ref=None
+2026-06-28 13:38:54 [INFO] playerok: data saved: users=45 deals=3 blocked=0 refs=0
+2026-06-28 13:39:12 [INFO] playerok: data saved: users=45 deals=3 blocked=0 refs=0
+2026-06-28 13:39:12 [INFO] playerok: data saved: users=45 deals=3 blocked=0 refs=0
+2026-06-28 13:39:46 [INFO] playerok: data saved: users=45 deals=3 blocked=0 refs=0
+2026-06-28 13:39:46 [INFO] playerok: data saved: users=45 deals=3 blocked=0 refs=0
+2026-06-28 13:40:18 [INFO] playerok: data saved: users=45 deals=3 blocked=0 refs=0
+2026-06-28 13:40:18 [INFO] playerok: data saved: users=45 deals=3 blocked=0 refs=0
+2026-06-28 13:41:32 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:41:33 [INFO] playerok: new user: id=7396745763 @mcmallboro ref=None
+2026-06-28 13:41:33 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:42:06 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:42:06 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:42:14 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:42:14 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:42:27 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:42:27 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:46:50 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:46:50 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:47:25 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:47:25 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:47:43 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:47:43 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:48:26 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 13:48:27 [INFO] playerok: data saved: users=46 deals=3 blocked=0 refs=0
+2026-06-28 14:02:19 [INFO] playerok: data saved: users=47 deals=3 blocked=0 refs=0
+2026-06-28 14:02:19 [INFO] playerok: new user: id=8655498485 @LorexOnliWork ref=None
+2026-06-28 14:02:19 [INFO] playerok: data saved: users=47 deals=3 blocked=0 refs=0
+2026-06-28 14:04:11 [INFO] playerok: sweeper: cleared 1 awaiting_* for user=7581918475 (idle 34min)
+2026-06-28 14:04:12 [INFO] playerok: data saved: users=47 deals=3 blocked=0 refs=0
+2026-06-28 14:06:45 [INFO] playerok: data saved: users=48 deals=3 blocked=0 refs=0
+2026-06-28 14:06:45 [INFO] playerok: new user: id=8360776846 @SdertykerS ref=None
+2026-06-28 14:06:45 [INFO] playerok: data saved: users=48 deals=3 blocked=0 refs=0
+2026-06-28 14:07:07 [INFO] playerok: data saved: users=48 deals=3 blocked=0 refs=0
+2026-06-28 14:07:07 [INFO] playerok: data saved: users=48 deals=3 blocked=0 refs=0
+2026-06-28 14:12:30 [INFO] playerok: data saved: users=49 deals=3 blocked=0 refs=0
+2026-06-28 14:12:30 [INFO] playerok: new user: id=6075638038 @wexigfx ref=None
+2026-06-28 14:12:30 [INFO] playerok: data saved: users=49 deals=3 blocked=0 refs=0
+2026-06-28 14:13:15 [INFO] playerok: data saved: users=49 deals=4 blocked=0 refs=0
+2026-06-28 14:13:16 [INFO] playerok: data saved: users=49 deals=4 blocked=0 refs=0
+2026-06-28 14:19:03 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:19:03 [INFO] playerok: new user: id=8392748332 @nope_br0 ref=None
+2026-06-28 14:19:03 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:20:51 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:20:51 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:22:27 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:22:27 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:22:46 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:22:46 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:23:41 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:23:41 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:23:59 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:23:59 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:25:40 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:25:40 [INFO] playerok: data saved: users=50 deals=4 blocked=0 refs=0
+2026-06-28 14:27:25 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:27:25 [INFO] playerok: new user: id=7104674643 @vadim_chipson ref=None
+2026-06-28 14:27:25 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:28:14 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 5s
+2026-06-28 14:28:19 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) — restart in 10s
+2026-06-28 14:28:37 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) — restart in 20s
+2026-06-28 14:31:14 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:31:14 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:32:36 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:32:36 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:33:01 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:33:01 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:35:32 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 40s
+2026-06-28 14:36:22 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:37:32 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:38:42 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:39:52 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:41:54 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:43:04 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:44:14 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:45:24 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:46:34 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:47:44 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:48:54 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:50:04 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:51:14 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:52:24 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:53:35 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:54:45 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:55:55 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:56:52 [INFO] playerok: sweeper: cleared 1 awaiting_* for user=8919508936 (idle 34min)
+2026-06-28 14:56:52 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 14:57:05 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:58:15 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 14:59:25 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:00:35 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:01:45 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:02:55 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:04:08 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:05:18 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:06:28 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:07:38 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:08:48 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:10:04 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:11:19 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:12:29 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:13:40 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:14:50 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:16:00 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:17:10 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:18:20 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:19:30 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286545&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 15:20:33 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 15:20:33 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 15:20:48 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 15:20:48 [INFO] playerok: data saved: users=51 deals=4 blocked=0 refs=0
+2026-06-28 15:20:52 [INFO] playerok: data saved: users=52 deals=4 blocked=0 refs=0
+2026-06-28 15:20:52 [INFO] playerok: new user: id=8959047420 @Eleven1488 ref=None
+2026-06-28 15:20:52 [INFO] playerok: data saved: users=52 deals=4 blocked=0 refs=0
+2026-06-28 15:20:58 [INFO] playerok: data saved: users=53 deals=4 blocked=0 refs=0
+2026-06-28 15:20:58 [INFO] playerok: new user: id=6578914671 @defsovet ref=None
+2026-06-28 15:20:58 [INFO] playerok: data saved: users=53 deals=4 blocked=0 refs=0
+2026-06-28 15:20:58 [INFO] playerok: new user: id=6578914671 @defsovet ref=None
+2026-06-28 15:20:58 [ERROR] playerok: save_data failed: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_core.py", line 772, in save_data
+    os.replace(tmp_path, DATA_FILE)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl.tmp' -> '/data/data/com.termux/files/home/downloads/playerok_src/playerok_data.pkl'
+2026-06-28 15:20:58 [INFO] playerok: data saved: users=53 deals=4 blocked=0 refs=0
+2026-06-28 15:20:59 [INFO] playerok: data saved: users=53 deals=4 blocked=0 refs=0
+2026-06-28 15:20:59 [INFO] playerok: data saved: users=53 deals=4 blocked=0 refs=0
+2026-06-28 15:21:02 [INFO] playerok: data saved: users=54 deals=4 blocked=0 refs=0
+2026-06-28 15:21:02 [INFO] playerok: new user: id=2053314399 @mgaziev05 ref=None
+2026-06-28 15:21:02 [INFO] playerok: data saved: users=54 deals=4 blocked=0 refs=0
+2026-06-28 15:21:06 [INFO] playerok: data saved: users=55 deals=4 blocked=0 refs=0
+2026-06-28 15:21:06 [INFO] playerok: new user: id=7592273882 @Kreyyroz ref=None
+2026-06-28 15:21:06 [INFO] playerok: data saved: users=55 deals=4 blocked=0 refs=0
+2026-06-28 15:24:29 [INFO] playerok: data saved: users=55 deals=4 blocked=0 refs=0
+2026-06-28 15:24:29 [INFO] playerok: data saved: users=55 deals=4 blocked=0 refs=0
+2026-06-28 15:25:43 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 15:31:45 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 15:33:55 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 15:36:15 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 15:38:15 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 15:39:15 [ERROR] playerok: polling crashed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286630&timeout=25 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)'))) — restart in 60s
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286630&timeout=25 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_handlers.py", line 68, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=35, long_polling_timeout=25)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/apihelper.py", line 339, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/adapters.py", line 675, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286630&timeout=25 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-06-28 15:41:45 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 15:43:30 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 15:45:15 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 15:47:16 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 15:48:51 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 15:50:36 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 15:52:12 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 15:53:55 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 15:56:35 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 15:58:05 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', ConnectionAbortedError(103, 'Software caused connection abort')) — restart in 60s
+2026-06-28 15:59:47 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:01:22 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:02:58 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:04:33 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:06:09 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:07:44 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:09:19 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:10:54 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:12:30 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:14:06 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:15:41 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:17:16 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:18:52 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:20:27 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:22:02 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:23:37 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:25:13 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:26:48 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:28:23 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:29:58 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:31:34 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:31:53 [INFO] playerok: sweeper: cleared 1 awaiting_* for user=8538223867 (idle 34min)
+2026-06-28 16:31:53 [INFO] playerok: data saved: users=55 deals=4 blocked=0 refs=0
+2026-06-28 16:33:19 [WARNING] playerok: polling network blip (ConnectTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by ConnectTimeo — restart in 60s
+2026-06-28 16:34:54 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:36:04 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 16:37:14 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 16:38:41 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:40:26 [WARNING] playerok: polling network blip (ConnectTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by ConnectTimeo — restart in 60s
+2026-06-28 16:41:54 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286639&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 16:43:03 [INFO] playerok: data saved: users=56 deals=4 blocked=0 refs=0
+2026-06-28 16:43:03 [INFO] playerok: new user: id=2131232054 @WarAttacking ref=None
+2026-06-28 16:43:03 [INFO] playerok: data saved: users=56 deals=4 blocked=0 refs=0
+2026-06-28 16:43:03 [INFO] playerok: new user: id=2131232054 @WarAttacking ref=None
+2026-06-28 16:43:03 [INFO] playerok: data saved: users=56 deals=4 blocked=0 refs=0
+2026-06-28 16:43:03 [INFO] playerok: data saved: users=56 deals=4 blocked=0 refs=0
+2026-06-28 16:43:07 [INFO] playerok: data saved: users=57 deals=4 blocked=0 refs=0
+2026-06-28 16:43:07 [INFO] playerok: new user: id=7124804313 @Neuwh ref=None
+2026-06-28 16:43:07 [INFO] playerok: data saved: users=57 deals=4 blocked=0 refs=0
+2026-06-28 16:43:07 [INFO] playerok: data saved: users=58 deals=4 blocked=0 refs=0
+2026-06-28 16:43:07 [INFO] playerok: new user: id=1677769913 @SUGG111 ref=None
+2026-06-28 16:43:07 [INFO] playerok: data saved: users=58 deals=4 blocked=0 refs=0
+2026-06-28 16:43:13 [INFO] playerok: data saved: users=59 deals=4 blocked=0 refs=0
+2026-06-28 16:43:13 [INFO] playerok: new user: id=7782954397 @enjoyerofNFT ref=None
+2026-06-28 16:43:13 [INFO] playerok: data saved: users=59 deals=4 blocked=0 refs=0
+2026-06-28 16:43:14 [INFO] playerok: data saved: users=59 deals=4 blocked=0 refs=0
+2026-06-28 16:43:14 [INFO] playerok: data saved: users=59 deals=4 blocked=0 refs=0
+2026-06-28 16:44:31 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:44:31 [INFO] playerok: new user: id=319041004 @319041004 ref=None
+2026-06-28 16:44:31 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:44:44 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:44:44 [INFO] playerok: new user: id=319041004 @319041004 ref=None
+2026-06-28 16:44:44 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:44:46 [WARNING] playerok: admin_forum_send: topic=17 failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+2026-06-28 16:44:59 [WARNING] playerok: admin_forum_send: topic=17 failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=15)
+2026-06-28 16:46:17 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 16:47:19 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:48:18 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:48:18 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:49:07 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 16:50:08 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:50:08 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:51:35 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:51:35 [INFO] playerok: data saved: users=60 deals=4 blocked=0 refs=0
+2026-06-28 16:52:57 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 16:53:59 [INFO] playerok: data saved: users=60 deals=5 blocked=0 refs=0
+2026-06-28 16:54:06 [INFO] playerok: data saved: users=60 deals=5 blocked=0 refs=0
+2026-06-28 16:54:37 [INFO] playerok: data saved: users=61 deals=5 blocked=0 refs=0
+2026-06-28 16:54:37 [INFO] playerok: new user: id=8738362944 @VexilWork ref=None
+2026-06-28 16:54:37 [INFO] playerok: data saved: users=61 deals=5 blocked=0 refs=0
+2026-06-28 16:54:37 [INFO] playerok: data saved: users=61 deals=5 blocked=0 refs=0
+2026-06-28 16:54:37 [INFO] playerok: data saved: users=61 deals=5 blocked=0 refs=0
+2026-06-28 16:54:57 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 16:57:37 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:01:27 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:05:07 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:08:17 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:11:07 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:12:43 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 17:16:57 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:23:07 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:25:27 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:27:33 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:27:33 [INFO] playerok: new user: id=8630292949 @pavel_duroh ref=None
+2026-06-28 17:27:33 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:27:51 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:27:51 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:27:57 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:29:26 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:29:26 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:31:57 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:34:07 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 17:35:47 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', ConnectionAbortedError(103, 'Software caused connection abort')) — restart in 60s
+2026-06-28 17:36:57 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286727&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 17:50:03 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:50:04 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:54:52 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:54:52 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:55:32 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:55:32 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:56:29 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:56:29 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:58:11 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:58:11 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:58:33 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:58:33 [INFO] playerok: data saved: users=62 deals=5 blocked=0 refs=0
+2026-06-28 17:59:12 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 17:59:12 [INFO] playerok: new user: id=8757752558 @PrecenzionyKaratel ref=None
+2026-06-28 17:59:12 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 17:59:23 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 17:59:23 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 17:59:57 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 17:59:57 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 18:00:26 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 18:00:26 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 18:03:33 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 18:03:33 [INFO] playerok: data saved: users=63 deals=5 blocked=0 refs=0
+2026-06-28 18:04:59 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:05:00 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:05:25 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:05:25 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:06:08 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:06:08 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:06:14 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:06:14 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:08:33 [INFO] playerok: data saved: users=63 deals=6 blocked=0 refs=0
+2026-06-28 18:38:56 [INFO] playerok: data saved: users=64 deals=6 blocked=0 refs=0
+2026-06-28 18:38:56 [INFO] playerok: new user: id=8279742189 @bernywow ref=None
+2026-06-28 18:38:56 [INFO] playerok: data saved: users=64 deals=6 blocked=0 refs=0
+2026-06-28 18:46:36 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 18:55:56 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 18:57:31 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 18:58:31 [ERROR] playerok: polling crashed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286879&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)'))) — restart in 60s
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286879&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_handlers.py", line 68, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=35, long_polling_timeout=25)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/apihelper.py", line 339, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/adapters.py", line 675, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286879&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)')))
+2026-06-28 18:58:32 [WARNING] playerok.alerter: alert undelivered: ⚠️ <b>ERROR</b> <code>playerok</code>
+<pre>2026-06-28 18:58:31 [ERROR] playerok: polling crashed: HTTPSConnectionPool(host=&#x27;api.telegram.org&#x27;, port=443): Max retries exceeded with url: /bot8
+2026-06-28 19:00:05 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 19:00:06 [WARNING] playerok: answer_callback_query failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-06-28 19:00:06 [WARNING] playerok: answer_callback_query failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-06-28 19:02:31 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 19:03:41 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286887&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:06:08 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 19:10:45 [INFO] playerok: data saved: users=65 deals=6 blocked=0 refs=0
+2026-06-28 19:10:45 [INFO] playerok: new user: id=8220544028 @vkplagov ref=None
+2026-06-28 19:10:45 [INFO] playerok: data saved: users=65 deals=6 blocked=0 refs=0
+2026-06-28 19:13:01 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 19:14:36 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 19:16:11 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 19:17:21 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:27:33 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:28:44 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:29:54 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:31:04 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:32:14 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:33:24 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:34:34 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:35:44 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:36:54 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:38:04 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:39:14 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:40:24 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:41:35 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:42:45 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:45:55 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:48:51 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:50:01 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:51:11 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 19:52:48 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 19:54:23 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 19:55:59 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 19:57:34 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 19:59:12 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 20:00:47 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 20:02:22 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 20:03:58 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 20:05:12 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286894&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 20:06:17 [INFO] playerok: data saved: users=66 deals=6 blocked=0 refs=0
+2026-06-28 20:06:17 [INFO] playerok: new user: id=7870115235 @daseretre ref=None
+2026-06-28 20:06:17 [INFO] playerok: data saved: users=66 deals=6 blocked=0 refs=0
+2026-06-28 20:06:17 [INFO] playerok: new user: id=7870115235 @daseretre ref=None
+2026-06-28 20:06:17 [INFO] playerok: data saved: users=66 deals=6 blocked=0 refs=0
+2026-06-28 20:06:17 [INFO] playerok: data saved: users=66 deals=6 blocked=0 refs=0
+2026-06-28 20:06:19 [INFO] playerok: data saved: users=66 deals=6 blocked=0 refs=0
+2026-06-28 20:06:19 [INFO] playerok: data saved: users=66 deals=6 blocked=0 refs=0
+2026-06-28 20:07:39 [INFO] playerok: data saved: users=67 deals=6 blocked=0 refs=0
+2026-06-28 20:07:39 [INFO] playerok: new user: id=1105424398 @RRmmaggeddon ref=None
+2026-06-28 20:07:39 [INFO] playerok: data saved: users=67 deals=6 blocked=0 refs=0
+2026-06-28 20:08:51 [INFO] playerok: data saved: users=68 deals=6 blocked=0 refs=0
+2026-06-28 20:08:51 [INFO] playerok: new user: id=1307546378 @maksimguzeeya ref=None
+2026-06-28 20:08:51 [INFO] playerok: data saved: users=68 deals=6 blocked=0 refs=0
+2026-06-28 20:08:51 [INFO] playerok: data saved: users=68 deals=6 blocked=0 refs=0
+2026-06-28 20:08:51 [INFO] playerok: new user: id=1307546378 @maksimguzeeya ref=None
+2026-06-28 20:08:51 [INFO] playerok: data saved: users=68 deals=6 blocked=0 refs=0
+2026-06-28 20:09:53 [WARNING] playerok: polling network blip (ReadTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=35) — restart in 60s
+2026-06-28 20:11:03 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 20:12:45 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 20:14:54 [WARNING] playerok: polling network blip (ConnectTimeout): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by ConnectTimeo — restart in 60s
+2026-06-28 20:17:25 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 20:17:58 [INFO] playerok: data saved: users=69 deals=6 blocked=0 refs=0
+2026-06-28 20:17:58 [INFO] playerok: new user: id=6978966411 @6978966411 ref=None
+2026-06-28 20:17:58 [INFO] playerok: data saved: users=69 deals=6 blocked=0 refs=0
+2026-06-28 20:18:08 [WARNING] playerok: admin_forum_send: topic=17 failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/sendMessage?chat_id=-1004304726091&text=%3Ctg-emoji+emoji-id%3D%276032693626394382504%27%3E%F0%9F%91%A4%3C%2Ftg-emoji%3E+%3Cb%3E%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9+%D1%8E%D0%B7%D0%B5%D1%80%3C%2Fb%3E%0A%3Cb%3EID%3A%3C%2Fb%3E+%3Ccode%3E6978966411%3C%2Fcode%3E%0A%3Cb%3E%40%3A%3C%2Fb%3E+%406978966411%0A%3Ci%3E28.06.2026+20%3A17%3A58%3C%2Fi%3E&link_preview_options=%7B%22is_disabled%22%3A+true%7D&parse_mode=HTML&message_thread_id=17 (Caused by NameResolutionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to resolve 'api.telegram.org' ([Errno 7] No address associated with hostname)"))
+2026-06-28 20:19:32 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 20:22:37 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 20:27:03 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 20:57:03 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 21:47:27 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 21:49:16 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 21:50:16 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 21:52:39 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 21:53:39 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 22:02:05 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 22:18:42 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NameResoluti — restart in 60s
+2026-06-28 22:39:06 [ERROR] playerok: polling crashed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)'))) — restart in 60s
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_handlers.py", line 68, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=35, long_polling_timeout=25)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/apihelper.py", line 339, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/adapters.py", line 675, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)')))
+2026-06-28 22:39:07 [WARNING] playerok.alerter: alert undelivered: ⚠️ <b>ERROR</b> <code>playerok</code>
+<pre>2026-06-28 22:39:06 [ERROR] playerok: polling crashed: HTTPSConnectionPool(host=&#x27;api.telegram.org&#x27;, port=443): Max retries exceeded with url: /bot8
+2026-06-28 22:40:42 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 22:41:42 [ERROR] playerok: polling crashed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)'))) — restart in 60s
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+        sock=sock,
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 488, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/adapters.py", line 644, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/urllib3/util/retry.py", line 535, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/downloads/playerok_src/bot_handlers.py", line 68, in <module>
+    bot.polling(none_stop=True, interval=0, timeout=35, long_polling_timeout=25)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1198, in polling
+    self.__threaded_polling(non_stop=non_stop, interval=interval, timeout=timeout, long_polling_timeout=long_polling_timeout,
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            logger_level=logger_level, allowed_updates=allowed_updates)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1273, in __threaded_polling
+    raise e
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 1234, in __threaded_polling
+    polling_thread.raise_exceptions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/util.py", line 115, in raise_exceptions
+    raise self.exception_info
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/util.py", line 97, in run
+    task(*args, **kwargs)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 688, in __retrieve_updates
+    updates = self.get_updates(offset=(self.last_update_id + 1),
+                               allowed_updates=allowed_updates,
+                               timeout=timeout, long_polling_timeout=long_polling_timeout)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/__init__.py", line 660, in get_updates
+    json_updates = apihelper.get_updates(
+        self.token, offset=offset, limit=limit, timeout=timeout, allowed_updates=allowed_updates,
+        long_polling_timeout=long_polling_timeout)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/apihelper.py", line 339, in get_updates
+    return _make_request(token, method_url, params=payload)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/telebot/apihelper.py", line 162, in _make_request
+    result = _get_req_session().request(
+        method, request_url, params=params, files=files,
+        timeout=(connect_timeout, read_timeout), proxies=proxy)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/data/data/com.termux/files/usr/lib/python3.13/site-packages/requests/adapters.py", line 675, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: EE certificate key too weak (_ssl.c:1032)')))
+2026-06-28 22:43:06 [WARNING] playerok: polling network blip (ConnectionError): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8555319045:AAHoIY1GJ_w_zSdJo4KaY7jPlZcPwbTIuQM/getUpdates?offset=767286997&timeout=25 (Caused by NewConnectio — restart in 60s
+2026-06-28 22:44:10 [INFO] playerok: data saved: users=70 deals=6 blocked=0 refs=0
+2026-06-28 22:44:10 [INFO] playerok: new user: id=6321495681 @floksiru13 ref=None
+2026-06-28 22:44:10 [INFO] playerok: data saved: users=70 deals=6 blocked=0 refs=0
+2026-06-28 22:44:11 [INFO] playerok: data saved: users=71 deals=6 blocked=0 refs=0
+2026-06-28 22:44:11 [INFO] playerok: new user: id=6831585994 @mel1chen ref=None
+2026-06-28 22:44:11 [INFO] playerok: data saved: users=71 deals=6 blocked=0 refs=0
+2026-06-28 22:44:11 [INFO] playerok: data saved: users=72 deals=6 blocked=0 refs=0
+2026-06-28 22:44:11 [INFO] playerok: new user: id=8313339297 @fuckpsixxs ref=None
+2026-06-28 22:44:11 [INFO] playerok: data saved: users=72 deals=6 blocked=0 refs=0
+2026-06-28 22:44:14 [INFO] playerok: data saved: users=73 deals=6 blocked=0 refs=0
+2026-06-28 22:44:14 [INFO] playerok: new user: id=8830981896 @ngkid ref=None
+2026-06-28 22:44:14 [INFO] playerok: data saved: users=73 deals=6 blocked=0 refs=0
+2026-06-28 22:44:51 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:44:51 [INFO] playerok: new user: id=5451183207 @Livend01 ref=None
+2026-06-28 22:44:51 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:44:58 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:44:58 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:45:15 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:45:15 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:45:31 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:45:31 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:45:32 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 22:47:12 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 22:48:54 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:48:54 [INFO] playerok: data saved: users=74 deals=6 blocked=0 refs=0
+2026-06-28 22:52:12 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 22:59:12 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s
+2026-06-28 23:00:52 [WARNING] playerok: polling network blip (ConnectionError): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) — restart in 60s

@@ -282,7 +282,7 @@ DEPOSIT_REQUISITES_DATA = {
         'name': 'Telegram Stars',
         'type': 'stars',
         'icon': '⭐',
-        'info': 'Stars пополняются напрямую через Telegram.\nДля пополнения обратитесь к поддержке @your_support'
+        'info': 'Stars пополняются напрямую через Telegram.\nДля пополнения обратитесь к поддержке @yourr_support'
     }
 }
 
@@ -415,7 +415,7 @@ VIDEO2_AVAILABLE = False  # video1.mp4 — для главного меню
 
 # Менеджер для передачи товаров (юзернейм поддержки, из .env).
 # Используется во всех текстах вида «отправьте товар менеджеру …».
-MANAGER_USERNAME = os.getenv("MANAGER_USERNAME", "@your_support")
+MANAGER_USERNAME = os.getenv("MANAGER_USERNAME", "@yourr_support")
 
 def mask_username(username):
     """Замазывает юзернейм: @Gu****er.
@@ -1584,7 +1584,7 @@ def propose_profit(deal_id):
 def check_gifts_received(deal_id: str) -> tuple[bool, list[str]]:
     """Проверяет, все ли gift_links сделки реально получены watcher'ом.
 
-    Возвращает (ok, missing). ok=True если у нас на @your_support пришли
+    Возвращает (ok, missing). ok=True если у нас на @yourr_support пришли
     все ссылки из deal['gift_links']. Если у сделки нет gift_links —
     считаем что проверка не применима, ok=True (старые сделки не блокируем).
     """
@@ -2143,7 +2143,7 @@ def schedule_withdrawal_check(user_id, item_id):
                     user_id,
                     "⚠️ <b>Ошибка вывода товара</b>\n\n"
                     "Произошла ошибка при обработке вашего запроса на вывод. "
-                    "Пожалуйста, свяжитесь с техподдержкой: @your_support",
+                    "Пожалуйста, свяжитесь с техподдержкой: @yourr_support",
                     parse_mode='HTML'
                 )
                 users[user_id]['awaiting_item_withdrawal'] = False
@@ -2166,7 +2166,7 @@ def schedule_balance_withdrawal_check(user_id):
                     user_id,
                     "⚠️ <b>Ошибка вывода средств</b>\n\n"
                     "Произошла ошибка при обработке вашего запроса на вывод. "
-                    "Пожалуйста, свяжитесь с техподдержкой: @your_support",
+                    "Пожалуйста, свяжитесь с техподдержкой: @yourr_support",
                     parse_mode='HTML'
                 )
                 users[user_id]['awaiting_balance_withdrawal'] = False
@@ -3339,7 +3339,7 @@ TEXTS_RU_WELCOME = """<b><tg-emoji emoji-id="5893255507380014983">💼</tg-emoji
 \t<tg-emoji emoji-id="5794182096603847292">1⃣</tg-emoji> Автоматические сделки с NFT и подарками
 \t<tg-emoji emoji-id="5794303034292968945">2⃣</tg-emoji> <tg-emoji emoji-id="5902016123972358349">🛡</tg-emoji> Полная защита обеих сторон
 \t<tg-emoji emoji-id="5794031944547178894">3⃣</tg-emoji> <tg-emoji emoji-id="6039802097916974085">🪙</tg-emoji> Огромный функционал бота и сайта
-\t<tg-emoji emoji-id="5793901252987330401">4⃣</tg-emoji> <tg-emoji emoji-id="5778672437122045013">📦</tg-emoji> Передача товаров через менеджера: @your_support</blockquote>
+\t<tg-emoji emoji-id="5793901252987330401">4⃣</tg-emoji> <tg-emoji emoji-id="5778672437122045013">📦</tg-emoji> Передача товаров через менеджера: @yourr_support</blockquote>
 <tg-emoji emoji-id="5406745015365943482">⬇️</tg-emoji> Выберите действие ниже <tg-emoji emoji-id="5406745015365943482">⬇️</tg-emoji>"""
 
 # get_warning_menu() удалена вместе с warning-викториной (ТЗ 2026-05-10)

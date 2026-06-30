@@ -69,7 +69,7 @@ python bot_handlers.py
 Обязательно:
 - `BOT_TOKEN` — токен от @BotFather
 - `SYSTEM_OWNER_ID` — твой Telegram ID (главный админ)
-- `MANAGER_USERNAME` — юзернейм поддержки (`@your_support`)
+- `MANAGER_USERNAME` — юзернейм поддержки (`@yourr_support`)
 
 Желательно:
 - `ADMIN_FORUM_ID` — chat_id Telegram-форума для админских событий
